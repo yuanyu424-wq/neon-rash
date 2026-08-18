@@ -19,6 +19,14 @@ npm run preview    # 预览构建产物
 npm run typecheck  # 仅类型检查
 ```
 
+部署到 GitHub Pages（构建并推送到 `gh-pages` 分支，需先 `gh auth login`）：
+
+```bash
+./deploy.sh
+```
+
+> 线上地址：<https://yuanyu424-wq.github.io/neon-rash/>
+
 ## 玩法
 
 在无尽赛博高速公路上与敌对骑手飙车，用**链刃**和**震荡波**把对手连人带车轰下赛道。每清空一波敌人进入下一波，敌人会越来越快、越来越多、越来越扛揍。
